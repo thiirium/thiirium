@@ -1,14 +1,24 @@
-<img width="600" height="48" alt="image" src="https://github.com/user-attachments/assets/6347a3f7-a55f-4512-8994-0dea516ca0c5" /> <br clear="right" />
+<img width="600" height="51" alt="image" src="https://github.com/user-attachments/assets/0e4420ca-3d85-4f60-adf5-796ea6267fde" />
+
 ㅤㅤㅤㅤㅤ   ◞     ㅤ ㅤ    ྀིㅤㅤ       ◟      ㅤㅤ       ͜ ׁ      ㅤ ㅤ    ˙  ㅤ ㅤ◞ ㅤ  ㅤ ㅤ ㅤ     ྀ   ㅤㅤ   ㅤㅤ   ♪
 
-<img width="600" height="337" alt="image" src="https://github.com/user-attachments/assets/fad71cf9-e4e3-452a-ba11-8cee47f93cc7" /> <br clear="left" />
+<img width="600" height="337" alt="image" src="https://github.com/user-attachments/assets/50430cbd-209d-441d-ba4a-33f1f29ed520" /><br clear="left" />
 
-<img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/2a55584b-cb01-4654-bde2-e4bf9682bbcf" />
-      hi
-      whats upthis is a wip
+<img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/8916fa29-04d6-4fcc-90a3-951bfbc0ead5" />
+      hi wip. how to warp text sos this isnt how i want it to look pls
+      <br clear="right" />
+
+<img width="200" height="3" alt="image" src="https://github.com/user-attachments/assets/59460c33-6bcf-4b96-bc24-621225107220" /><img width="200" height="3" alt="image" src="https://github.com/user-attachments/assets/59460c33-6bcf-4b96-bc24-621225107220" /><img width="200" height="3" alt="image" src="https://github.com/user-attachments/assets/59460c33-6bcf-4b96-bc24-621225107220" />
+
+<img width="99" height="56" alt="image" src="https://github.com/user-attachments/assets/d698ec4e-581b-415b-9a2e-6a5be2936807" /><img width="99" height="56" alt="image" src="https://github.com/user-attachments/assets/b6a21fe6-b61a-4c42-bf1a-612a0af9d303" /><img width="101" height="57" alt="image" src="https://github.com/user-attachments/assets/b4c87571-96a7-4878-8266-df15ca9e6053" /><img width="99" height="56" alt="image" src="https://github.com/user-attachments/assets/b91e2a2a-e7b7-4d85-a945-3ffa6b0ca588" /><img width="99" height="56" alt="image" src="https://github.com/user-attachments/assets/f0800585-d8a0-4eb2-8613-533c63fec67e" /><img width="99" height="56" alt="image" src="https://github.com/user-attachments/assets/9ab7060b-525a-44ec-8f8b-1eed62260478" />
+
+
+
+
+
+
 <br clear="right" />
 
-<img width="200" height="6" alt="image" src="https://github.com/user-attachments/assets/f2c7eda5-8bb0-4bf6-b8d0-8cfe4e72e98a" /><img width="200" height="6" alt="image" src="https://github.com/user-attachments/assets/f2c7eda5-8bb0-4bf6-b8d0-8cfe4e72e98a" /><img width="200" height="6" alt="image" src="https://github.com/user-attachments/assets/f2c7eda5-8bb0-4bf6-b8d0-8cfe4e72e98a" />
 
 
 
