@@ -4,9 +4,17 @@
 
 <img width="600" height="337" alt="image" src="https://github.com/user-attachments/assets/50430cbd-209d-441d-ba4a-33f1f29ed520" /><br clear="left" />
 
-<img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/8916fa29-04d6-4fcc-90a3-951bfbc0ead5" />
-      hi wip. how to warp text sos this isnt how i want it to look pls
-      <br clear="right" />
+<img align="left" width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/8916fa29-04d6-4fcc-90a3-951bfbc0ead5" />
+      yo hi im magne <br clear="right" />
+      this is a wip <br clear="right" />
+      this will be updated <br clear="right" />
+      highkey robothearted #datrobot <br clear="right" />
+      pls use hy/hym or hy/hymn on me <br clear="right" />
+      if not u can use he him i guess <br clear="right" />
+      or other neos on my prns page <br clear="right" />
+      puppy eyes...pls use my neos *begs <br clear="right" />
+      im rly cool kinda awkward #hi <br clear="right" />
+      pls interact i might not interact first. dont kill. <br clear="right" /> <br clear="left" />
 
 <img width="200" height="3" alt="image" src="https://github.com/user-attachments/assets/59460c33-6bcf-4b96-bc24-621225107220" /><img width="200" height="3" alt="image" src="https://github.com/user-attachments/assets/59460c33-6bcf-4b96-bc24-621225107220" /><img width="200" height="3" alt="image" src="https://github.com/user-attachments/assets/59460c33-6bcf-4b96-bc24-621225107220" />
 
